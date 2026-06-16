@@ -36,3 +36,6 @@ dist/
 # Backups (often created by AI edits)
 *.bak
 *.orig
+
+# Temporary
+tmp/
