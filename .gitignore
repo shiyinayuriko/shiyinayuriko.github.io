@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Debug
+*.log
+
+# AI Tools
+.codegraph/
+.opencode/
+.aider*
+.claude/
+.continue/
+.cline/
+.augment/
+.amazonq/
+.windsurf/
+
+# Backups (often created by AI edits)
+*.bak
+*.orig
